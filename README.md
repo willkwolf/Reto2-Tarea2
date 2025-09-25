@@ -1,12 +1,12 @@
 # qa-test-tdd
 
-Este proyecto contiene una calculadora simple y pruebas automatizadas usando Jest.
+Este proyecto contiene un generador de fibonacci simple y pruebas automatizadas usando Jest.
 
 ## Instalación
 
 1. Clona el repositorio:
    ```sh
-   git clone https://github.com/michaelpena2404/qa-test-tdd.git
+   git clone https://github.com/willkwolf/Reto2-Tarea2.git
    cd qa-test-tdd
    ```
 
@@ -27,15 +27,14 @@ Esto ejecutará las pruebas definidas en la carpeta `tests/` usando Jest.
 
 ## Estructura de archivos
 
-- `src/calculadora.js`: Código fuente de la calculadora.
-- `tests/calculadora.test.js`: Pruebas unitarias para la calculadora.
+- `src/fibonacci.js`: Código fuente de generador de fibonacci
+- `tests/fibonacci.test.js`: Pruebas unitarias del generador.
 
 ## Ejemplo de prueba
 
 ```js
-const { suma } = require("../src/calculadora");
+const { generateFibonacciSequence } = require("../src/fibonacci");
 
-test("debería sumar dos números", () => {
-  expect(suma(2, 3)).toBe(5);
-});
-```
+test('debe retornar la secuencia correcta para n = 7', () => {
+        expect(generateFibonacciSequence(7)).toEqual([0, 1, 1, 2, 3, 5, 8]);
+    })
